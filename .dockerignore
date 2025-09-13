@@ -1,0 +1,9 @@
+bin/
+obj/
+*.user
+*.suo
+*.sln
+Dockerfile*
+node_modules/
+.git/
+.gitignore
